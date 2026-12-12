@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonathan Gondim — Desenvolvedor de Software, Python &amp; IA</title>
+  <meta
+    name="description"
+    content="Portfólio profissional de Jonathan — Desenvolvedor de Software, Python &amp; IA com base sólida em Infraestrutura. Bacharel em Ciência da Computação, formado em Engenharia de Software e especializando em Inteligência Artificial Generativa."
+  />
+  <meta name="theme-color" content="#0B0F19" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jonathangondim.github.io/" />
+  <meta property="og:image" content="https://jonathangondim.github.io/assets/video-thumb.png" />
+  <meta property="og:title" content="Jonathan Gondim — Desenvolvedor de Software, Python &amp; IA" />
+  <meta
+    property="og:description"
+    content="Transformo problemas operacionais em sistemas eficientes, automações e aplicações web."
+  />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            surface: {
+              950: '#0B0F19',
+              900: '#111827',
+              800: '#1F2937',
+            },
+            accent: {
+              blue: '#3B82F6',
+              cyan: '#06B6D4',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#0B0F19] text-gray-100 font-sans selection:bg-blue-500/30 selection:text-cyan-200">
+  <!-- =======================================================================
+       1. NAVBAR (Fixed with blur)
+       ======================================================================= -->
+  <header id="navbar" class="navbar-glass fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Navegação principal">
+      <!-- Logo Textual -->
+      <a
+        href="#sobre"
+        class="font-mono text-base sm:text-lg font-bold tracking-tight text-white hover:text-cyan-300 transition-colors flex items-center gap-1"
+        aria-label="Jonathan Gondim - Início"
+      >
+        <span class="text-[#3B82F6]">&lt;</span><span>Jonathan Gondim</span><span class="text-[#06B6D4]"> /&gt;</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+        <a href="#sobre" class="nav-link hover:text-white">Sobre</a>
+        <a href="#projetos" class="nav-link hover:text-white">Projetos</a>
+        <a href="#experiencia" class="nav-link hover:text-white">Experiência</a>
+        <a href="#formacao" class="nav-link hover:text-white">Formação &amp; Certificações</a>
+        <a
+          href="#contato"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#3B82F6] hover:bg-blue-500 text-white font-medium text-sm shadow-lg shadow-blue-500/20 transition-all hover:shadow-blue-500/35 active:scale-[0.98]"
+        >
+          Contato
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-gray-300 hover:text-white hover:bg-[#111827] border border-transparent hover:border-[#1F2937] transition-colors"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Abrir menu de navegação"
+      >
+        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[#1F2937] bg-[#0B0F19]/95 backdrop-blur-xl">
+      <div class="px-4 pt-3 pb-5 space-y-1.5">
+        <a href="#sobre" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-[#111827]">
+          Sobre
+        </a>
+        <a href="#projetos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-[#111827]">
+          Projetos
+        </a>
+        <a href="#experiencia" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-[#111827]">
+          Experiência
+        </a>
+        <a href="#formacao" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-[#111827]">
+          Formação &amp; Certificações
+        </a>
+        <a href="#stack" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-gray-300 hover:text-white hover:bg-[#111827]">
+          Stack Tecnológica
+        </a>
+        <div class="pt-2">
+          <a
+            href="#contato"
+            class="mobile-nav-link block w-full text-center px-4 py-2.5 rounded-lg bg-[#3B82F6] hover:bg-blue-500 text-white font-medium text-sm transition-colors"
+          >
+            Contato
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. HERO SECTION (#sobre)
+         ===================================================================== -->
+    <section id="sobre" class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden hero-glow">
+      <!-- Subtle Grid Overlay -->
+      <div class="absolute inset-0 bg-grid-pattern opacity-45 pointer-events-none" aria-hidden="true"></div>
+      <div
+        class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0B0F19] to-transparent pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-12 items-center">
+          <!-- Hero Main Content -->
+          <div class="lg:col-span-6 space-y-6">
+            <!-- Availability Badge -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#111827]/90 border border-[#1F2937] shadow-sm">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#06B6D4] opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#06B6D4]"></span>
+              </span>
+              <span class="font-mono text-xs sm:text-[13px] text-cyan-300 font-medium">
+                Disponível para projetos &amp; oportunidades
+              </span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight text-white leading-[1.12]">
+              Desenvolvedor de Software,
+              <span class="text-gradient">Python &amp; IA</span>
+              com base sólida em Infraestrutura.
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-base sm:text-lg text-gray-400 leading-relaxed max-w-2xl">
+              Bacharel em Ciência da Computação, formado em Engenharia de Software e especializando em Inteligência Artificial Generativa.
+              Transformo problemas operacionais em sistemas eficientes, automações e aplicações web.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a
+                href="#projetos"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#3B82F6] to-blue-600 hover:from-blue-500 hover:to-[#06B6D4] text-white font-semibold text-sm sm:text-base shadow-lg shadow-blue-500/25 transition-all duration-200 hover:-translate-y-0.5"
+              >
+                <span>Explorar Projetos</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+
+              <!-- LinkedIn -->
+              <div class="inline-flex items-center rounded-xl bg-[#111827] border border-[#1F2937] p-1">
+                <!-- EDITE AQUI: URL do LinkedIn -->
+                <a
+                  href="https://www.linkedin.com/in/jonathangondim/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-gray-200 hover:text-white hover:bg-[#1F2937]/80 transition-colors"
+                >
+                  <svg class="w-4 h-4 text-[#3B82F6]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Quick Highlights Strip -->
+            <div class="pt-4 grid grid-cols-3 gap-4 max-w-lg border-t border-[#1F2937]/80">
+              <div>
+                <p class="font-mono text-lg sm:text-xl font-bold text-white">Python &amp; IA</p>
+                <p class="text-xs text-gray-400">FastAPI, LLMs &amp; Async</p>
+              </div>
+              <div>
+                <p class="font-mono text-lg sm:text-xl font-bold text-white">18 Lojas</p>
+                <p class="text-xs text-gray-400">Concessionárias atendidas</p>
+              </div>
+              <div>
+                <p class="font-mono text-lg sm:text-xl font-bold text-white">Infra + Dev</p>
+                <p class="text-xs text-gray-400">Visão ponta a ponta</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right: Video Presentation Card -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-[#111827] border border-[#1F2937] shadow-2xl shadow-black/50 overflow-hidden">
+              <!-- Player Header -->
+              <div class="flex items-center justify-between px-4 py-3 bg-[#0B0F19]/80 border-b border-[#1F2937]">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                  <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
+                </div>
+                <span class="font-mono text-xs text-gray-400">apresentacao.mp4</span>
+                <span class="font-mono text-[11px] text-[#06B6D4]">16:9 HD</span>
+              </div>
+
+              <!-- Video Body (16:9) -->
+              <!-- EDITE AQUI: coloque seu vídeo em assets/apresentacao.mp4 (e opcionalmente uma capa em assets/video-thumb.jpg) -->
+              <div class="relative aspect-video bg-[#0B0F19] group">
+                <video
+                  id="intro-video"
+                  class="w-full h-full object-cover"
+                  controls
+                  preload="metadata"
+                  playsinline
+                  poster="assets/video-thumb.png"
+                >
+                  <source src="assets/apresentacao.mp4" type="video/mp4" />
+                  <source src="assets/apresentacao.webm" type="video/webm" />
+                  Seu navegador não suporta a reprodução de vídeo HTML5.
+                </video>
+
+                <!-- Botão de Play inicial (some automaticamente ao reproduzir) -->
+                <button
+                  id="video-play-overlay"
+                  type="button"
+                  aria-label="Reproduzir vídeo de apresentação"
+                  class="hidden absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-3 bg-[#0B0F19]/55 hover:bg-[#0B0F19]/40 transition-colors cursor-pointer"
+                >
+                  <span class="w-16 h-16 rounded-full bg-gradient-to-br from-[#3B82F6] to-[#06B6D4] flex items-center justify-center shadow-lg shadow-blue-500/35 group-hover:scale-105 transition-transform">
+                    <svg class="w-7 h-7 text-white ml-1" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#111827]/90 border border-[#1F2937] font-mono text-xs text-gray-200">
+                    Assistir apresentação
+                  </span>
+                </button>
+
+                <!-- Fallback exibido automaticamente caso o arquivo de vídeo ainda não exista -->
+                <div
+                  id="video-placeholder"
+                  class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-[#0B0F19] via-[#111827] to-[#0B0F19]"
+                >
+                  <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#06B6D4] mb-3">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <p class="text-sm font-semibold text-white">Vídeo de Apresentação</p>
+                  <p class="text-xs text-gray-400 mt-1 max-w-xs">
+                    Explicando meus projetos, arquitetura e soluções na prática.
+                  </p>
+                  <span class="mt-3 px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] font-mono text-[11px] text-cyan-300">
+                    assets/apresentacao.mp4
+                  </span>
+                </div>
+              </div>
+
+              <!-- Status Footer -->
+              <div class="px-5 py-3 bg-[#0B0F19]/60 border-t border-[#1F2937] flex items-center justify-between text-xs font-mono">
+                <span class="text-gray-400 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  tour: projetos &amp; bastidores
+                </span>
+                <a href="#projetos" class="text-[#3B82F6] hover:text-[#06B6D4] transition-colors">
+                  ver projetos &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. PROJETOS (#projetos)
+         ===================================================================== -->
+    <section id="projetos" class="py-20 sm:py-24 border-t border-[#1F2937]/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+            // Portfólio Selecionado
+          </span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-white">
+            Projetos em Destaque
+          </h2>
+          <p class="mt-3 text-gray-400 text-sm sm:text-base">
+            Soluções desenvolvidas para resolver gargalos operacionais reais com foco em performance, confiabilidade e automação inteligente.
+          </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Projeto 1 -->
+          <article class="card-interactive project-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-start justify-between gap-4 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#3B82F6]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                  </svg>
+                </div>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-400">
+                  Multi-loja &bull; 13 Unidades
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2.5">
+                Sistema de Inventário de Ativos e Licenças
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Gestão multi-loja (13 unidades) com banco local, controle de IPs, sistemas operacionais e exportação automatizada de relatórios para governança de TI.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="tech-tag px-2.5 py-1 rounded-md">Python</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">FastAPI</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">SQLite</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">JavaScript</span>
+              </div>
+            </div>
+
+            <!-- Action Links -->
+            <div class="pt-4 border-t border-[#1F2937] flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4 text-sm font-medium">
+                <!-- EDITE AQUI: Link da Demo -->
+                <a
+                  href="#contato"
+                  class="inline-flex items-center gap-1.5 text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+                >
+                  <span>Demo</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+              <span class="font-mono text-[11px] text-gray-500">01</span>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="card-interactive project-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-start justify-between gap-4 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-[#06B6D4]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-cyan-300">
+                  IA &amp; Compras
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2.5">
+                Cotação AI &amp; Inteligência de Compras
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Sistema com IA para leitura, normalização e comparação de orçamentos de múltiplos fornecedores, com alertas históricos de variação de preços e exportação para Excel.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="tech-tag px-2.5 py-1 rounded-md">Python</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">FastAPI</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">IA/LLMs</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">SQLite</span>
+              </div>
+            </div>
+
+            <!-- Action Links -->
+            <div class="pt-4 border-t border-[#1F2937] flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4 text-sm font-medium">
+                <a
+                  href="#contato"
+                  class="inline-flex items-center gap-1.5 text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+                >
+                  <span>Demo</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+              <span class="font-mono text-[11px] text-gray-500">02</span>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="card-interactive project-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-start justify-between gap-4 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#3B82F6]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-400">
+                  Alta Performance
+                </span>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2.5">
+                Consulta Simultânea de CEP
+              </h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                Aplicação de consulta assíncrona em múltiplas APIs simultâneas para contornar instabilidades, timeouts e captchas com alta velocidade e resiliência.
+              </p>
+
+              <!-- Tech Tags -->
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="tech-tag px-2.5 py-1 rounded-md">Python</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">APIs REST</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">Async</span>
+              </div>
+            </div>
+
+            <!-- Action Links -->
+            <div class="pt-4 border-t border-[#1F2937] flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4 text-sm font-medium">
+                <a
+                  href="#contato"
+                  class="inline-flex items-center gap-1.5 text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+                >
+                  <span>Demo</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+              <span class="font-mono text-[11px] text-gray-500">03</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. EXPERIÊNCIA PROFISSIONAL (#experiencia)
+         ===================================================================== -->
+    <section id="experiencia" class="py-20 sm:py-24 border-t border-[#1F2937]/70 bg-[#0B0F19]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-14 reveal">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+            // Trajetória
+          </span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-white">
+            Experiência Profissional
+          </h2>
+          <p class="mt-3 text-gray-400 text-sm sm:text-base">
+            Em TI desde 2019: do suporte autônomo à responsabilidade pela infraestrutura de 18 concessionárias, unindo redes, sistemas, implantação de lojas e desenvolvimento de soluções com Python e IA.
+          </p>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="relative pl-7 sm:pl-10 space-y-8">
+          <!-- Vertical Line -->
+          <div class="timeline-line absolute left-2.5 sm:left-3.5 top-2 bottom-2 w-0.5 rounded-full" aria-hidden="true"></div>
+
+          <!-- Experience Item 1 -->
+          <article class="relative reveal">
+            <span
+              class="absolute -left-[25px] sm:-left-[33px] top-6 w-4 h-4 rounded-full bg-[#0B0F19] border-2 border-[#06B6D4] shadow-[0_0_12px_rgba(6,182,212,0.65)]"
+              aria-hidden="true"
+            ></span>
+            <div class="card-interactive rounded-2xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
+                <div>
+                  <h3 class="text-lg sm:text-xl font-bold text-white">
+                    Suporte de TI A
+                  </h3>
+                  <p class="font-mono text-sm text-[#3B82F6] font-medium">Grupo EuroAmericas</p>
+                  <p class="font-mono text-xs text-gray-500 mt-0.5">Rio de Janeiro/RJ &bull; Presencial &bull; Tempo integral</p>
+                </div>
+                <div class="flex flex-col sm:items-end gap-1.5">
+                  <span class="font-mono text-xs px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 w-fit">
+                    jun/2024 &ndash; atual
+                  </span>
+                  <span class="font-mono text-[11px] text-gray-500">5 anos e 4 meses na empresa</span>
+                </div>
+              </div>
+
+              <ul class="space-y-2 text-sm sm:text-[15px] text-gray-400 leading-relaxed mb-4 list-none">
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Manutenção de firewall (<strong class="text-gray-200 font-medium">PfSense e FortiGate</strong>), rede, software e hardware em <strong class="text-gray-200 font-medium">18 concessionárias</strong> no Rio de Janeiro.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Administração de banco de dados <strong class="text-gray-200 font-medium">PL/SQL</strong> e consultas no sistema <strong class="text-gray-200 font-medium">NBS</strong>.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Gerenciamento de usuários (<strong class="text-gray-200 font-medium">Active Directory</strong>) em servidores Windows e parametrização de permissões no NBS.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Instalação e validação da infraestrutura de TI (hardware, software, rede/VPN e firewall) no <strong class="text-gray-200 font-medium">lançamento de novas lojas</strong>.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Liderança e suporte técnico na implementação e consultoria do sistema/metodologia <strong class="text-gray-200 font-medium">ATC (Volkswagen)</strong>, garantindo a integração de sistemas e a transição digital do atendimento.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Criação de soluções para otimizar processos internos com <strong class="text-gray-200 font-medium">Python e AI-Native Software Engineering</strong>.</span></li>
+                <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Carga de novos veículos no sistema, emissão/cancelamento de notas fiscais e lançamento de custos em veículos.</span></li>
+              </ul>
+
+              <p class="text-sm sm:text-[15px] text-gray-400 leading-relaxed mb-5">
+                Faço parte de uma equipe de TI que passa semanalmente por todas as concessionárias do grupo (Fiat, Jeep, Peugeot, Citroën, Volkswagen, Ford, GWM, Jaecoo, Omoda e Chevrolet). Na semana em que estou presente, sou o responsável pela unidade, criando soluções e resolvendo demandas diárias e imprevisíveis.
+              </p>
+
+              <!-- Progressão de cargos -->
+              <div class="mb-5 p-4 rounded-xl bg-[#0B0F19] border border-[#1F2937]">
+                <p class="font-mono text-[11px] uppercase tracking-wider text-gray-400 mb-3">Evolução na empresa</p>
+                <ol class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+                  <li class="rounded-lg border border-[#1F2937] p-3">
+                    <p class="text-sm font-semibold text-gray-200">Trainee de TI</p>
+                    <p class="font-mono text-[11px] text-gray-500">set/2021 &ndash; mai/2022</p>
+                  </li>
+                  <li class="rounded-lg border border-[#1F2937] p-3">
+                    <p class="text-sm font-semibold text-gray-200">Operador de TI</p>
+                    <p class="font-mono text-[11px] text-gray-500">jun/2022 &ndash; jun/2023</p>
+                  </li>
+                  <li class="rounded-lg border border-[#1F2937] p-3">
+                    <p class="text-sm font-semibold text-gray-200">Suporte de TI B</p>
+                    <p class="font-mono text-[11px] text-gray-500">jul/2023 &ndash; jun/2024</p>
+                  </li>
+                  <li class="rounded-lg border border-cyan-500/40 bg-cyan-500/5 p-3">
+                    <p class="text-sm font-semibold text-cyan-300">Suporte de TI A</p>
+                    <p class="font-mono text-[11px] text-gray-400">jun/2024 &ndash; atual</p>
+                  </li>
+                </ol>
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">PfSense</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">FortiGate</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Redes &amp; VPN</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">PL/SQL</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">NBS</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Active Directory</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">ATC Volkswagen</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Python</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience Item 2 -->
+          <article class="relative reveal">
+            <span
+              class="absolute -left-[25px] sm:-left-[33px] top-6 w-4 h-4 rounded-full bg-[#0B0F19] border-2 border-[#3B82F6] shadow-[0_0_12px_rgba(59,130,246,0.45)]"
+              aria-hidden="true"
+            ></span>
+            <div class="card-interactive rounded-2xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
+                <div>
+                  <h3 class="text-lg sm:text-xl font-bold text-white">
+                    Implantação, Suporte &amp; Desenvolvimento de Sistemas
+                  </h3>
+                  <p class="font-mono text-sm text-[#3B82F6] font-medium">ARTY MODAS</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full bg-[#0B0F19] border border-[#1F2937] text-gray-300 w-fit">
+                  Varejo de Moda
+                </span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                <!-- Texto -->
+                <div class="md:col-span-8 space-y-4">
+                  <ul class="space-y-2 text-sm sm:text-[15px] text-gray-400 leading-relaxed list-none">
+                    <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span><strong class="text-gray-200 font-medium">Implantação de lojas</strong>, incluindo a unidade de <strong class="text-gray-200 font-medium">Brasília (DF)</strong>: instalação e configuração de PDV, impressoras térmicas e multifuncionais, cabeamento do caixa e preparação das estações para a inauguração.</span></li>
+                    <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Suporte ao sistema <strong class="text-gray-200 font-medium">Linx SaaS</strong> e treinamento das equipes de loja.</span></li>
+                    <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span>Suporte ao usuário, hardware, periféricos e rede.</span></li>
+                    <li class="flex gap-2"><span class="text-[#06B6D4] mt-0.5">&rsaquo;</span><span><strong class="text-gray-200 font-medium">Criação de sistemas</strong> e automações sob medida para compras e áreas administrativas, reduzindo retrabalho manual e acelerando relatórios gerenciais.</span></li>
+                  </ul>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">Linx SaaS</span>
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">Implantação de Loja</span>
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">Suporte ao Usuário</span>
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">PDV &amp; Periféricos</span>
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">Python</span>
+                    <span class="tech-tag px-2.5 py-0.5 rounded-md">Automação de Processos</span>
+                  </div>
+                </div>
+
+                <!-- Vídeo vertical da implantação -->
+                <div class="md:col-span-4">
+                  <div class="relative mx-auto w-full max-w-[240px] rounded-xl overflow-hidden border border-[#1F2937] bg-[#0B0F19] shadow-lg shadow-black/40">
+                    <video
+                      class="w-full aspect-[9/16] object-cover"
+                      controls
+                      preload="metadata"
+                      playsinline
+                      poster="assets/arty-modas-implantacao-thumb.jpg"
+                    >
+                      <source src="assets/arty-modas-implantacao.mp4" type="video/mp4" />
+                      Seu navegador não suporta a reprodução de vídeo HTML5.
+                    </video>
+                  </div>
+                  <p class="mt-2 text-center font-mono text-[11px] text-gray-500">
+                    Implantação &bull; Brasília/DF
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience Item 3 -->
+          <article class="relative reveal">
+            <span
+              class="absolute -left-[25px] sm:-left-[33px] top-6 w-4 h-4 rounded-full bg-[#0B0F19] border-2 border-[#1F2937]"
+              aria-hidden="true"
+            ></span>
+            <div class="card-interactive rounded-2xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+                <div>
+                  <h3 class="text-lg sm:text-xl font-bold text-white">
+                    Técnico de Suporte em TI
+                  </h3>
+                  <p class="font-mono text-sm text-[#3B82F6] font-medium">I9help Informática</p>
+                  <p class="font-mono text-xs text-gray-500 mt-0.5">Rio de Janeiro/RJ &bull; Híbrido &bull; Freelance</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full bg-[#0B0F19] border border-[#1F2937] text-gray-300 w-fit">
+                  fev/2021 &ndash; set/2021
+                </span>
+              </div>
+              <p class="text-sm sm:text-[15px] text-gray-400 leading-relaxed mb-4">
+                Suporte técnico e help desk presencial e remoto para clientes de diversos segmentos (advocacia, contabilidade, engenharia, entre outros): atendimento a chamados, manutenção de equipamentos, suporte a redes e sistemas, orientação a usuários e resolução de problemas em ambiente corporativo.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Help Desk</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Gestão de Incidentes</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Atendimento ao Cliente</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Redes</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience Item 4 -->
+          <article class="relative reveal">
+            <span
+              class="absolute -left-[25px] sm:-left-[33px] top-6 w-4 h-4 rounded-full bg-[#0B0F19] border-2 border-[#1F2937]"
+              aria-hidden="true"
+            ></span>
+            <div class="card-interactive rounded-2xl p-6 sm:p-7">
+              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+                <div>
+                  <h3 class="text-lg sm:text-xl font-bold text-white">
+                    Suporte Técnico de TI
+                  </h3>
+                  <p class="font-mono text-sm text-[#3B82F6] font-medium">Autônomo</p>
+                </div>
+                <span class="font-mono text-xs px-3 py-1 rounded-full bg-[#0B0F19] border border-[#1F2937] text-gray-300 w-fit">
+                  2019 &ndash; 2020
+                </span>
+              </div>
+              <p class="text-sm sm:text-[15px] text-gray-400 leading-relaxed">
+                Início da trajetória em TI: prospecção ativa de empresas oferecendo serviços de TI e aprendizado contínuo com cursos online e com a prática do dia a dia.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Destaque: Atuação em Campo, Implantações & Treinamentos -->
+        <div class="mt-10 card-interactive rounded-2xl p-5 sm:p-7 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+            <!-- Foto -->
+            <div class="lg:col-span-5">
+              <div class="relative overflow-hidden rounded-xl border border-[#1F2937] bg-[#0B0F19] shadow-lg shadow-black/40">
+                <img
+                  src="assets/implantacao-treinamento.jpg"
+                  alt="Treinamento presencial e implantação de loja em campo"
+                  loading="lazy"
+                  class="w-full h-64 sm:h-72 lg:h-64 object-cover object-center hover:scale-[1.02] transition-transform duration-300"
+                />
+              </div>
+            </div>
+
+            <!-- Mini Texto -->
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+                  // Atuação em Campo
+                </span>
+                <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-blue-500/10 border border-blue-500/25 text-blue-300">
+                  Automotivo &amp; Moda
+                </span>
+              </div>
+
+              <h3 class="text-xl sm:text-2xl font-bold text-white">
+                Implantação de Lojas, Infraestrutura &amp; Treinamentos
+              </h3>
+
+              <p class="text-sm sm:text-[15px] text-gray-400 leading-relaxed">
+                Além do desenvolvimento e sustentação remota, tenho vivência prática em campo — incluindo <strong class="text-gray-200 font-medium">viagens para fora do estado</strong> para implantação de novas unidades, validação completa de infraestrutura de rede e <strong class="text-gray-200 font-medium">treinamento presencial de equipes</strong>, inclusive na operação do sistema <strong class="text-gray-200 font-medium">Linx</strong>. Essa rotina consolidou minha experiência nos ramos <strong class="text-gray-200 font-medium">automotivo</strong> e de <strong class="text-gray-200 font-medium">moda</strong>, conectando tecnologia diretamente à operação das lojas.
+              </p>
+
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Implantação de Lojas</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Validação de Rede</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Treinamento Linx</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Setor Automotivo</span>
+                <span class="tech-tag px-2.5 py-0.5 rounded-md">Setor de Moda</span>
+              </div>
+
+              <!-- Marcas atendidas no setor automotivo -->
+              <div class="pt-3 border-t border-[#1F2937]/80">
+                <p class="font-mono text-[11px] uppercase tracking-wider text-gray-400 mb-2">
+                  Experiência com marcas automotivas:
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Ford</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Fiat</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Peugeot</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Citroën</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">GWM</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Jaecoo</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Omoda</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Chevrolet</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Jeep</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">Volkswagen</span>
+                  <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-gray-200">GAC</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES (#formacao)
+         ===================================================================== -->
+    <section id="formacao" class="py-20 sm:py-24 border-t border-[#1F2937]/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+            // Base Acadêmica &amp; Credenciais
+          </span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-white">
+            Formação &amp; Certificações
+          </h2>
+          <p class="mt-3 text-gray-400 text-sm sm:text-base">
+            Formação sólida em Ciência da Computação aliada a especializações em Engenharia de Software, IA Generativa e certificações técnicas.
+          </p>
+        </div>
+
+        <!-- Card de Formação Acadêmica -->
+        <div class="rounded-2xl bg-[#111827] border border-[#1F2937] p-6 sm:p-8 mb-10 reveal">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#3B82F6]">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-white">Formação Acadêmica</h3>
+              <p class="font-mono text-xs text-gray-400">Graduação &amp; Pós-graduações</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Graduação -->
+            <div class="p-5 rounded-xl bg-[#0B0F19] border border-[#1F2937] hover:border-emerald-500/40 transition-colors">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
+                Graduação &bull; Concluído
+              </span>
+              <h4 class="mt-3 text-base font-bold text-white">
+                Bacharelado em Ciência da Computação
+              </h4>
+              <p class="font-mono text-xs text-[#3B82F6] mt-1">UniAmérica</p>
+              <p class="mt-2 text-xs text-gray-400 leading-relaxed">
+                Fundamentos de algoritmos, estruturas de dados, sistemas operacionais, redes e engenharia de software.
+              </p>
+            </div>
+
+            <!-- Pós 1 -->
+            <div class="p-5 rounded-xl bg-[#0B0F19] border border-[#1F2937] hover:border-emerald-500/40 transition-colors">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
+                Pós-graduação &bull; Concluído
+              </span>
+              <h4 class="mt-3 text-base font-bold text-white">
+                Engenharia de Software
+              </h4>
+              <p class="font-mono text-xs text-[#3B82F6] mt-1">UniAmérica</p>
+              <p class="mt-2 text-xs text-gray-400 leading-relaxed">
+                Arquitetura limpa, design de sistemas escaláveis, qualidade de código, DevOps e boas práticas de entrega.
+              </p>
+            </div>
+
+            <!-- Pós 2 -->
+            <div class="p-5 rounded-xl bg-[#0B0F19] border border-[#1F2937] hover:border-cyan-500/40 transition-colors">
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/25">
+                Pós-graduação &bull; Em andamento
+              </span>
+              <h4 class="mt-3 text-base font-bold text-white">
+                Inteligência Artificial Generativa
+              </h4>
+              <p class="font-mono text-xs text-[#06B6D4] mt-1">IBMR</p>
+              <p class="mt-2 text-xs text-gray-400 leading-relaxed">
+                LLMs aplicados a negócios, engenharia de prompts, pipelines de extração de dados e agentes autônomos.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid de Certificações Alura (6 cards editáveis) -->
+        <div class="mb-5 flex items-center justify-between reveal">
+          <h3 class="text-lg sm:text-xl font-bold text-white">Certificações Alura</h3>
+          <span class="font-mono text-xs text-gray-500">06 credenciais &bull; Alura</span>
+        </div>
+
+        <!-- EDITE AQUI: Atualize o atributo href de cada botão "Ver Credencial" com o link real do certificado -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Certificação 1: Back-end -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#06B6D4]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">Back-end</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                Desenvolvimento de APIs, arquitetura de serviços, lógica de negócio, integração de sistemas e boas práticas em back-end.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="Back-end"
+                data-cert-area="Alura • Desenvolvimento Back-end"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificação 2: DevOps -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#3B82F6]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">DevOps</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                Linux, automação de ambientes, pipelines CI/CD, containers, deploy contínuo e infraestrutura como código.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="DevOps"
+                data-cert-area="Alura • Infraestrutura &amp; DevOps"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificação 3: Dados -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#06B6D4]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">Dados</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                Modelagem de bancos de dados, consultas SQL/PL-SQL, análise, tratamento e estruturação de dados corporativos.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="Dados"
+                data-cert-area="Alura • Engenharia &amp; Análise de Dados"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificação 4: Gestão & Negócios -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#3B82F6]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">Gestão &amp; Negócios</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                Agilidade, gestão de produtos e projetos de TI, alinhamento técnico com objetivos de negócio e entrega de valor.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="Gestão &amp; Negócios"
+                data-cert-area="Alura • Gestão &amp; Negócios"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificação 5: Inteligência Artificial -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#06B6D4]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">Inteligência Artificial</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                IA aplicada, engenharia de prompts, integração com LLMs, automações inteligentes e produtividade com modelos generativos.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="Inteligência Artificial"
+                data-cert-area="Alura • Inteligência Artificial"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Certificação 6: Cibersegurança -->
+          <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#0B0F19] border border-[#1F2937] text-[#3B82F6]">
+                  Alura
+                </span>
+                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <h4 class="text-base font-bold text-white">Cibersegurança</h4>
+              <p class="mt-1.5 text-xs text-gray-400 leading-relaxed">
+                Segurança de aplicações e redes, prevenção de vulnerabilidades, boas práticas defensivas e proteção de ativos digitais.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-[#1F2937] flex items-center justify-between">
+              <span class="font-mono text-[11px] text-gray-500">Certificação Alura</span>
+              <a
+                href="#"
+                data-cert-title="Cibersegurança"
+                data-cert-area="Alura • Cibersegurança"
+                class="cert-btn inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
+              >
+                Ver Credencial &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. STACK TECNOLÓGICA (#stack)
+         ===================================================================== -->
+    <section id="stack" class="py-20 sm:py-24 border-t border-[#1F2937]/70 bg-[#0B0F19]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+            // Ferramentas &amp; Tecnologias
+          </span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-white">
+            Stack Tecnológica
+          </h2>
+          <p class="mt-3 text-gray-400 text-sm sm:text-base">
+            Conjunto técnico organizado por camada — do servidor e segurança de rede até APIs, front-end e automação com Inteligência Artificial.
+          </p>
+        </div>
+
+        <!-- 4 Categorized Stack Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Categoria 1: Back-end & Dados -->
+          <div class="card-interactive rounded-2xl p-6 reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#3B82F6]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-white">Back-end &amp; Dados</h3>
+                <p class="font-mono text-xs text-gray-400">APIs, persistência e performance</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Python</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">FastAPI</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">SQLite</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">PL/SQL</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">APIs REST</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">AsyncIO</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Exportação Excel / Relatórios</span>
+            </div>
+          </div>
+
+          <!-- Categoria 2: Front-end -->
+          <div class="card-interactive rounded-2xl p-6 reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-[#06B6D4]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-white">Front-end</h3>
+                <p class="font-mono text-xs text-gray-400">Interfaces limpas e responsivas</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-tag px-3 py-1.5 rounded-lg">HTML5 Semântico</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">CSS3</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Tailwind CSS</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">JavaScript (ES6+)</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">UI/UX Responsivo</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Dashboards Web</span>
+            </div>
+          </div>
+
+          <!-- Categoria 3: IA & Automação -->
+          <div class="card-interactive rounded-2xl p-6 reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-[#06B6D4]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-white">IA &amp; Automação</h3>
+                <p class="font-mono text-xs text-gray-400">Inteligência aplicada a operações</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-tag px-3 py-1.5 rounded-lg">IA Generativa</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">LLMs &amp; Prompt Engineering</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Normalização de Documentos</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Automação de Processos</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Integrações Corporativas</span>
+            </div>
+          </div>
+
+          <!-- Categoria 4: Infraestrutura & Redes -->
+          <div class="card-interactive rounded-2xl p-6 reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-[#3B82F6]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-white">Infraestrutura &amp; Redes</h3>
+                <p class="font-mono text-xs text-gray-400">Base sólida de servidores e segurança</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Linux</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Windows Server</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">PfSense</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">FortiGate</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Segurança de Redes</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Controle de IPs &amp; Ativos</span>
+              <span class="tech-tag px-3 py-1.5 rounded-lg">Git &amp; Deploy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CONTATO (#contato)
+         ===================================================================== -->
+    <section id="contato" class="py-20 sm:py-24 border-t border-[#1F2937]/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Left Column: Direct Contact Channels -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-[#06B6D4] font-semibold">
+                // Vamos Conversar
+              </span>
+              <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-white">
+                Entre em Contato
+              </h2>
+              <p class="mt-3 text-gray-400 text-sm sm:text-base leading-relaxed">
+                Tem um desafio operacional, projeto sob medida, automação com IA ou oportunidade de carreira? Escolha o canal de sua preferência ou envie uma mensagem rápida.
+              </p>
+            </div>
+
+            <!-- Direct Links Grid -->
+            <div class="space-y-3">
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/jonathangondim/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-interactive rounded-xl p-4 flex items-center justify-between group"
+              >
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-lg bg-[#0B0F19] border border-[#1F2937] flex items-center justify-center text-[#3B82F6] group-hover:border-blue-500/40 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-white">LinkedIn</p>
+                    <p class="font-mono text-xs text-gray-400">https://www.linkedin.com/in/jonathangondim/</p>
+                  </div>
+                </div>
+                <span class="text-gray-500 group-hover:text-[#06B6D4] transition-colors">&rarr;</span>
+              </a>
+
+              <!-- E-mail (com botão copiar) -->
+              <div class="card-interactive rounded-xl p-4 flex items-center justify-between gap-3">
+                <a
+                  href="mailto:contato@Jonathan Gondim"
+                  class="flex items-center gap-3.5 min-w-0 flex-1 group"
+                >
+                  <div class="w-10 h-10 rounded-lg bg-[#0B0F19] border border-[#1F2937] flex items-center justify-center text-[#06B6D4] shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-sm font-semibold text-white group-hover:text-cyan-300 transition-colors">E-mail</p>
+                    <p id="contact-email-text" class="font-mono text-xs text-gray-400 truncate">jonathan.gondim2015@yahoo.com.br</p>
+                  </div>
+                </a>
+                <button
+                  id="copy-email-btn"
+                  type="button"
+                  class="font-mono text-[11px] px-2.5 py-1.5 rounded-lg bg-[#0B0F19] border border-[#1F2937] text-gray-300 hover:text-white hover:border-blue-500/40 transition-colors shrink-0"
+                  aria-label="Copiar e-mail"
+                >
+                  Copiar
+                </button>
+              </div>
+
+              <!-- WhatsApp -->
+              <!-- EDITE AQUI: Substitua 5500000000000 pelo seu número com DDI+DDD -->
+              <a
+                href="https://wa.me/5521996329949?text=Ol%C3%A1%20Jonathan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-interactive rounded-xl p-4 flex items-center justify-between group"
+              >
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-lg bg-[#0B0F19] border border-[#1F2937] flex items-center justify-center text-emerald-400 group-hover:border-emerald-500/40 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12.031 2C6.498 2 2 6.498 2 12.031c0 1.766.461 3.49 1.337 5.013L2 22l5.085-1.334a9.97 9.97 0 0 0 4.946 1.309h.004c5.532 0 10.03-4.498 10.03-10.031C22.065 6.498 17.564 2 12.031 2zm5.851 14.234c-.248.698-1.443 1.334-2.008 1.418-.517.077-1.17.109-1.889-.12-.436-.139-.997-.324-1.716-.634-3.02-1.304-4.992-4.345-5.143-4.547-.15-.202-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.276-.302.602-.377.802-.377.2 0 .401.002.576.01.185.009.433-.07.677.517.248.598.848 2.068.923 2.218.075.151.125.327.025.528-.1.201-.15.327-.301.503-.151.176-.317.393-.452.528-.15.15-.307.313-.132.615.176.302.78 1.287 1.675 2.085 1.151 1.026 2.121 1.345 2.422 1.496.301.151.477.126.652-.075.176-.201.752-.879.953-1.181.2-.302.401-.252.677-.151.276.1 1.756.828 2.057.979.301.15.502.226.577.352.075.125.075.728-.173 1.426z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-white">WhatsApp</p>
+                    <p class="font-mono text-xs text-gray-400">Atendimento rápido</p>
+                  </div>
+                </div>
+                <span class="text-gray-500 group-hover:text-emerald-400 transition-colors">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Quick Contact Form -->
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-2xl bg-[#111827] border border-[#1F2937] p-6 sm:p-8 shadow-xl shadow-black/30">
+              <div class="mb-6">
+                <h3 class="text-lg sm:text-xl font-bold text-white">Enviar Mensagem Rápida</h3>
+                <p class="text-xs sm:text-sm text-gray-400 mt-1">
+                  Preencha os campos abaixo e retornarei o mais breve possível.
+                </p>
+              </div>
+
+              <form id="contact-form" class="space-y-4" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="name" class="block text-xs font-mono text-gray-300 mb-1.5">
+                      Nome *
+                    </label>
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Seu nome completo"
+                      class="form-input w-full rounded-xl px-4 py-3 text-sm"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-xs font-mono text-gray-300 mb-1.5">
+                      E-mail *
+                    </label>
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="voce@empresa.com"
+                      class="form-input w-full rounded-xl px-4 py-3 text-sm"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="subject" class="block text-xs font-mono text-gray-300 mb-1.5">
+                    Assunto *
+                  </label>
+                  <input
+                    id="subject"
+                    name="subject"
+                    type="text"
+                    required
+                    placeholder="Ex: Automação com IA, Sistema sob medida ou Oportunidade"
+                    class="form-input w-full rounded-xl px-4 py-3 text-sm"
+                  />
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-mono text-gray-300 mb-1.5">
+                    Mensagem *
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Conte brevemente sobre o projeto, desafio ou oportunidade..."
+                    class="form-input w-full rounded-xl px-4 py-3 text-sm resize-y"
+                  ></textarea>
+                </div>
+
+                <!-- Feedback Banner -->
+                <div
+                  id="form-feedback"
+                  class="hidden rounded-xl px-4 py-3 text-sm border"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                  <button
+                    id="submit-btn"
+                    type="submit"
+                    class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#3B82F6] to-blue-600 hover:from-blue-500 hover:to-[#06B6D4] text-white font-semibold text-sm shadow-lg shadow-blue-500/20 transition-all hover:-translate-y-0.5 active:scale-[0.98]"
+                  >
+                    <span>Enviar Mensagem</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                  <span class="font-mono text-[11px] text-gray-500">
+                    Resposta rápida via e-mail ou WhatsApp
+                  </span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER
+       ======================================================================= -->
+  <footer class="border-t border-[#1F2937] bg-[#0B0F19] py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="#sobre" class="font-mono text-sm font-bold text-white">
+          <span class="text-[#3B82F6]">&lt;</span>Jonathan Gondim<span class="text-[#06B6D4]"> /&gt;</span>
+        </a>
+        <span class="text-gray-600">&bull;</span>
+        <p class="text-xs text-gray-400">
+          &copy; <span id="current-year">2026</span> Jonathan. Todos os direitos reservados.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-5 text-xs font-mono text-gray-400">
+        <a href="#sobre" class="hover:text-white transition-colors">Topo &uarr;</a>
+        <a href="#projetos" class="hover:text-white transition-colors">Projetos</a>
+        <a href="#experiencia" class="hover:text-white transition-colors">Experiência</a>
+        <a href="#contato" class="hover:text-[#06B6D4] transition-colors">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       CREDENTIAL PREVIEW MODAL (para cards com link placeholder '#')
+       ======================================================================= -->
+  <div
+    id="cert-modal"
+    class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+  >
+    <div class="w-full max-w-md rounded-2xl bg-[#111827] border border-[#1F2937] p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span id="cert-modal-area" class="font-mono text-xs text-[#06B6D4]">Área</span>
+          <h3 id="cert-modal-title" class="text-lg font-bold text-white mt-1">Certificação</h3>
+        </div>
+        <button
+          id="cert-modal-close"
+          type="button"
+          class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-[#1F2937] transition-colors"
+          aria-label="Fechar modal"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="text-sm text-gray-400 leading-relaxed mb-5">
+        Credencial configurável. Para vincular o certificado oficial, basta substituir o atributo <code class="font-mono text-xs text-cyan-300 bg-[#0B0F19] px-1.5 py-0.5 rounded">href="#"</code> deste card no arquivo <code class="font-mono text-xs text-cyan-300 bg-[#0B0F19] px-1.5 py-0.5 rounded">index.html</code> pela URL pública da credencial.
+      </p>
+      <div class="flex justify-end">
+        <button
+          id="cert-modal-ok"
+          type="button"
+          class="px-4 py-2 rounded-lg bg-[#3B82F6] hover:bg-blue-500 text-white text-sm font-medium transition-colors"
+        >
+          Entendido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

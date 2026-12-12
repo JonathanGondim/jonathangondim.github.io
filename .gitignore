@@ -1,0 +1,8 @@
+# Vídeos brutos / originais (pesados demais para o GitHub)
+videos-brutos/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
