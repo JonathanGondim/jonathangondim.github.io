@@ -171,8 +171,8 @@
 
             <!-- Subtitle -->
             <p class="text-base sm:text-lg text-gray-400 leading-relaxed max-w-2xl">
-              Bacharel em Ciência da Computação, formado em Engenharia de Software e especializando em Inteligência Artificial Generativa.
-              Transformo problemas operacionais em sistemas eficientes, automações e aplicações web.
+              Bacharel em Ciência da Computação, formado em Engenharia de Software e especializado em Inteligência Artificial Generativa.
+              
             </p>
 
             <!-- Primary & Secondary CTAs -->
@@ -189,7 +189,7 @@
 
               <!-- LinkedIn -->
               <div class="inline-flex items-center rounded-xl bg-[#111827] border border-[#1F2937] p-1">
-                <!-- EDITE AQUI: URL do LinkedIn -->
+    
                 <a
                   href="https://www.linkedin.com/in/jonathangondim/"
                   target="_blank"
@@ -232,11 +232,10 @@
                   <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
                 </div>
                 <span class="font-mono text-xs text-gray-400">apresentacao.mp4</span>
-                <span class="font-mono text-[11px] text-[#06B6D4]">16:9 HD</span>
+                <span class="font-mono text-[11px] text-[#06B6D4]">16:9</span>
               </div>
 
-              <!-- Video Body (16:9) -->
-              <!-- EDITE AQUI: coloque seu vídeo em assets/apresentacao.mp4 (e opcionalmente uma capa em assets/video-thumb.jpg) -->
+             
               <div class="relative aspect-video bg-[#0B0F19] group">
                 <video
                   id="intro-video"
@@ -251,7 +250,7 @@
                   Seu navegador não suporta a reprodução de vídeo HTML5.
                 </video>
 
-                <!-- Botão de Play inicial (some automaticamente ao reproduzir) -->
+                
                 <button
                   id="video-play-overlay"
                   type="button"
@@ -268,7 +267,7 @@
                   </span>
                 </button>
 
-                <!-- Fallback exibido automaticamente caso o arquivo de vídeo ainda não exista -->
+                
                 <div
                   id="video-placeholder"
                   class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-[#0B0F19] via-[#111827] to-[#0B0F19]"
@@ -339,10 +338,10 @@
               </div>
 
               <h3 class="text-xl font-bold text-white mb-2.5">
-                Sistema de Inventário de Ativos e Licenças
+                Sistema de Inventário de Ativos, Chamados, Comunicação, Monitoramento e Licenças
               </h3>
               <p class="text-sm text-gray-400 leading-relaxed mb-5">
-                Gestão multi-loja (13 unidades) com banco local, controle de IPs, sistemas operacionais e exportação automatizada de relatórios para governança de TI.
+                Gestão multi-loja (+18 unidades) com banco local, controle de IPs, sistemas operacionais e exportação automatizada de relatórios para governança de TI.
               </p>
 
               <!-- Tech Tags -->
@@ -351,13 +350,15 @@
                 <span class="tech-tag px-2.5 py-1 rounded-md">FastAPI</span>
                 <span class="tech-tag px-2.5 py-1 rounded-md">SQLite</span>
                 <span class="tech-tag px-2.5 py-1 rounded-md">JavaScript</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">Rede</span>
+                <span class="tech-tag px-2.5 py-1 rounded-md">Vpn</span>
               </div>
             </div>
 
             <!-- Action Links -->
             <div class="pt-4 border-t border-[#1F2937] flex items-center justify-between gap-4">
               <div class="flex items-center gap-4 text-sm font-medium">
-                <!-- EDITE AQUI: Link da Demo -->
+               
                 <a
                   href="#contato"
                   class="inline-flex items-center gap-1.5 text-[#3B82F6] hover:text-[#06B6D4] transition-colors"
@@ -824,13 +825,12 @@
           </div>
         </div>
 
-        <!-- Grid de Certificações Alura (6 cards editáveis) -->
+        <!-- Grid de Certificações Alura -->
         <div class="mb-5 flex items-center justify-between reveal">
-          <h3 class="text-lg sm:text-xl font-bold text-white">Certificações Alura</h3>
-          <span class="font-mono text-xs text-gray-500">06 credenciais &bull; Alura</span>
+          <h3 class="text-lg sm:text-xl font-bold text-white">Principais Certificações Alura</h3>
         </div>
 
-        <!-- EDITE AQUI: Atualize o atributo href de cada botão "Ver Credencial" com o link real do certificado -->
+        
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <!-- Certificação 1: Back-end -->
           <article class="card-interactive rounded-2xl p-5 flex flex-col justify-between reveal">
@@ -1166,7 +1166,7 @@
                 <span class="text-gray-500 group-hover:text-[#06B6D4] transition-colors">&rarr;</span>
               </a>
 
-              <!-- E-mail (com botão copiar) -->
+              <!-- E-mail -->
               <div class="card-interactive rounded-xl p-4 flex items-center justify-between gap-3">
                 <a
                   href="mailto:contato@Jonathan Gondim"
@@ -1193,7 +1193,7 @@
               </div>
 
               <!-- WhatsApp -->
-              <!-- EDITE AQUI: Substitua 5500000000000 pelo seu número com DDI+DDD -->
+              
               <a
                 href="https://wa.me/5521996329949?text=Ol%C3%A1%20Jonathan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."
                 target="_blank"
@@ -1339,9 +1339,7 @@
     </div>
   </footer>
 
-  <!-- =======================================================================
-       CREDENTIAL PREVIEW MODAL (para cards com link placeholder '#')
-       ======================================================================= -->
+
   <div
     id="cert-modal"
     class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
